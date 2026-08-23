@@ -1,0 +1,20 @@
+{
+  "name": "iran-public-relations",
+  "owner": {
+    "name": "rezak1001"
+  },
+  "metadata": {
+    "description": "بسته اسکیل‌های روابط عمومی حرفه‌ای بومی ایران — نشست خبری، نمایشگاه، رویداد، حمایت مالی، بازدید رسانه‌ای و تقویم شمسی و قمری",
+    "version": "1.0.0",
+    "pluginRoot": "."
+  },
+  "plugins": [
+    {
+      "name": "iran-public-relations",
+      "source": ".",
+      "description": "شش اسکیل روابط عمومی بومی ایران با دروازه اجباری تقویم شمسی، قمری و تجاری. سازگار با استاندارد باز Agent Skills.",
+      "version": "1.0.0",
+      "keywords": ["public-relations", "iran", "persian", "press-conference", "exhibition", "event-planning", "sponsorship", "media-visit", "calendar"]
+    }
+  ]
+}
