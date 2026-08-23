@@ -1,0 +1,11 @@
+{
+  "name": "iran-public-relations",
+  "version": "1.0.0",
+  "description": "بسته اسکیل‌های روابط عمومی بومی ایران. شش اسکیل — نشست خبری، نمایشگاه و غرفه، رویداد سازمانی، حمایت مالی، بازدید رسانه‌ای و تقویم — که منطق حرفه‌ای جهانی را بر بستر واقعیت اکوسیستم ایران اجرا می‌کنند. هر اسکیل پیش از پیشنهاد هر تاریخی از دروازه اجباری تقویم شمسی، قمری و تجاری عبور می‌کند. نوشته‌شده بر اساس استاندارد باز Agent Skills و قابل استفاده در کلاد، ChatGPT و Gemini.",
+  "author": {
+    "name": "rezak1001"
+  },
+  "homepage": "https://github.com/rezak1001/iran-public-relations",
+  "license": "MIT",
+  "keywords": ["public-relations", "iran", "persian", "press-conference", "exhibition", "event-planning", "sponsorship", "media-visit", "calendar", "farsi"]
+}
