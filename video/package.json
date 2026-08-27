@@ -1,0 +1,26 @@
+{
+  "name": "iran-pr-promo-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion animation of the Iran Public Relations skills plugin promo banner",
+  "scripts": {
+    "dev": "remotion studio",
+    "studio": "remotion studio",
+    "render": "remotion render PromoBanner out/promo-banner.mp4",
+    "still": "remotion still PromoBanner out/promo-banner.png --frame=300",
+    "gif": "remotion render PromoBanner out/promo-banner.gif --codec=gif --every-nth-frame=2 --scale=0.5",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.518",
+    "@remotion/google-fonts": "^4.0.518",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "remotion": "^4.0.518"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.5",
+    "typescript": "^7.0.2"
+  }
+}

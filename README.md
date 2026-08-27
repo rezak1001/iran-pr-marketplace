@@ -73,6 +73,7 @@ iran-public-relations/
 ├── .claude-plugin/          ← فقط برای نصب در Claude
 │   ├── marketplace.json
 │   └── plugin.json
+├── video/                   ← بنر متحرک معرفی (Remotion)
 └── skills/                  ← منبع اصلی، استاندارد و مشترک بین همه پلتفرم‌ها
     ├── iran-calendar/
     ├── press-conference-planner/
@@ -104,6 +105,25 @@ iran-public-relations/
 سناریوی اجرا شامل حالت ترکیبی و چندروزه · بریف غرفه برای غرفه‌ساز · کاربرگ
 امتیازدهی شش‌معیاره حمایت · فرم رضایت تصویربرداری · کاربرگ ارزیابی تاریخ · جدول
 مقایسه تاریخ‌های کاندید.
+
+## ویدیوی معرفی
+
+بنر متحرک معرفی بسته با [Remotion](https://remotion.dev) در پوشه `video/` ساخته
+شده است. کل صحنه — صفحه پایه، پنج پایه آجری، مدل‌ها و تقویم — در کد و با
+CSS 3D ساخته می‌شود و هیچ فایل تصویری از بیرون ندارد.
+
+![بنر معرفی](assets/promo-banner.png)
+
+خروجی رندرشده: [`assets/promo-banner.mp4`](assets/promo-banner.mp4) — ۱۵ ثانیه، ۱۹۲۰×۱۰۸۰.
+
+```bash
+cd video
+npm install
+npm run studio     # پیش‌نمایش زنده
+npm run render     # خروجی out/promo-banner.mp4
+```
+
+جزئیات صحنه، تایم‌لاین و نکات رندر در `video/README.md`.
 
 ## نگهداری
 
